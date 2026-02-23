@@ -6,6 +6,8 @@ import Layout from "@/components/Layout";
 import SolarCalculator from "@/components/SolarCalculator";
 import { useLanguage } from "@/contexts/LanguageContext";
 import heroImg from "@/assets/hero-solar.jpg";
+import Maruees from "@/components/Maruees";
+
 
 const fadeUp = {
   hidden: { opacity: 0, y: 40 },
@@ -153,6 +155,9 @@ const Index = () => {
           ))}
         </div>
       </section>
+
+<Maruees />
+
 
       {/* Customer Reviews */}
       <section className="bg-foreground text-background">
